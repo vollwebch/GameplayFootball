@@ -24,4 +24,4 @@ elif command -v websockify &> /dev/null; then
 fi
 
 sleep 1
-echo "🖥️  Pantalla virtual lista en http://localhost:6080/vnc.html"
+echo "Pantalla virtual lista en http://localhost:6080/vnc.html"

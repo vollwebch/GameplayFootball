@@ -1,5 +1,6 @@
 {
   "name": "GameplayFootball",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
   "forwardPorts": [
     {
       "label": "noVNC (ver el juego)",
