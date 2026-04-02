@@ -1,0 +1,5 @@
+set(SDL2_GFX_INCLUDE_DIRS "/home/z/.local/include/SDL2")
+set(SDL2_GFX_DIRS "${SDL2_GFX_INCLUDE_DIRS}")
+set(SDL2_GFX_LIBRARIES "/home/z/my_boost/usr/lib/x86_64-linux-gnu/libSDL2_gfx.a")
+set(SDL2_GFX_FOUND TRUE)
+message(STATUS "FindSDL2_gfx: Using hardcoded paths")

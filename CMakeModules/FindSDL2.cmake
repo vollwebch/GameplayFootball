@@ -1,0 +1,6 @@
+set(SDL2_INCLUDE_DIR "/home/z/.local/include/SDL2")
+set(SDL2_LIBRARY "/home/z/my_boost/usr/lib/x86_64-linux-gnu/libSDL2.so")
+set(SDL2_LIBRARIES "${SDL2_LIBRARY}")
+set(SDL2_INCLUDE_DIRS "${SDL2_INCLUDE_DIR}")
+set(SDL2_FOUND TRUE)
+message(STATUS "FindSDL2: Using hardcoded paths")

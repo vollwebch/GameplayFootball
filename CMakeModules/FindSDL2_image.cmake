@@ -1,0 +1,5 @@
+set(SDL2_IMAGE_INCLUDE_DIRS "/home/z/.local/include/SDL2")
+set(SDL2_IMAGE_DIRS "${SDL2_IMAGE_INCLUDE_DIRS}")
+set(SDL2_IMAGE_LIBRARIES "/home/z/my_boost/usr/lib/x86_64-linux-gnu/libSDL2_image.a")
+set(SDL2_IMAGE_FOUND TRUE)
+message(STATUS "FindSDL2_image: Using hardcoded paths")

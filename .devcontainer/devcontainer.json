@@ -1,0 +1,17 @@
+{
+  "name": "GameplayFootball",
+  "forwardPorts": [
+    {
+      "label": "noVNC (ver el juego)",
+      "description": "Abre este enlace en tu navegador para ver y jugar",
+      "onAutoForward": true,
+      "port": 6080
+    }
+  ],
+  "postCreateCommand": "sudo bash .devcontainer/setup.sh",
+  "customizations": {
+    "vscode": {
+      "extensions": []
+    }
+  }
+}

@@ -1,0 +1,6 @@
+set(OPENGL_INCLUDE_DIR "/home/z/.local/include")
+set(OPENGL_gl_LIBRARY "/home/z/my_boost/usr/lib/x86_64-linux-gnu/libGL.so.1")
+set(OPENGL_glx_LIBRARY "/home/z/my_boost/usr/lib/x86_64-linux-gnu/libGLX.so.0")
+set(OPENGL_LIBRARIES "${OPENGL_gl_LIBRARY}")
+set(OPENGL_FOUND TRUE)
+message(STATUS "FindOpenGL: Using hardcoded paths")

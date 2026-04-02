@@ -1,0 +1,5 @@
+set(SDL2_TTF_INCLUDE_DIRS "/home/z/.local/include/SDL2")
+set(SDL2_TTF_DIRS "${SDL2_TTF_INCLUDE_DIRS}")
+set(SDL2_TTF_LIBRARIES "/home/z/my_boost/usr/lib/x86_64-linux-gnu/libSDL2_ttf.a")
+set(SDL2_TTF_FOUND TRUE)
+message(STATUS "FindSDL2_ttf: Using hardcoded paths")
