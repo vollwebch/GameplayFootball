@@ -1,7 +1,0 @@
-{
-  "name": "GameplayFootball",
-  "forwardPorts": [
-    6080
-  ],
-  "postCreateCommand": "sudo bash .devcontainer/setup.sh || true"
-}
